@@ -1,7 +1,7 @@
-## Interface: 120100, 120007, 120005, 120105
+## Interface: 120100, 120007, 120005, 120105, 120107
 ## Title: Titan Panel [|cffd6266cBeledarTimeBroker|r]
 ## Notes: Displays spawn timers for EU and NA regions.
-## Version: 8.8
+## Version: 8.9
 ## Author: BloodDragon2580
 ## IconTexture: Interface\AddOns\BeledarTimeBroker\Media\Texture\logo
 
